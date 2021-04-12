@@ -8,36 +8,18 @@
 │   ├── img_extractors
 │   │   ├── flickr_api_extractor.py
 │   │   ├── iiif_extractor.py
-│   │   ├── __init__.py
-│   │   └── __pycache__
-│   │       ├── flickr_api_extractor.cpython-38.pyc
-│   │       ├── iiif_extractor.cpython-38.pyc
-│   │       └── __init__.cpython-38.pyc
+│   │   └── __init__.py
 │   ├── __init__.py
 │   ├── modeles
 │   │   ├── data.py
 │   │   ├── __init__.py
-│   │   ├── __pycache__
-│   │   │   ├── data.cpython-38.pyc
-│   │   │   ├── __init__.cpython-38.pyc
-│   │   │   └── users.cpython-38.pyc
 │   │   └── users.py
-│   ├── __pycache__
-│   │   ├── app.cpython-38.pyc
-│   │   ├── constantes.cpython-38.pyc
-│   │   └── __init__.cpython-38.pyc
 │   ├── routes
 │   │   ├── api.py
 │   │   ├── collections.py
 │   │   ├── errors.py
 │   │   ├── generic.py
-│   │   ├── __init__.py
-│   │   └── __pycache__
-│   │       ├── api.cpython-38.pyc
-│   │       ├── collections.cpython-38.pyc
-│   │       ├── errors.cpython-38.pyc
-│   │       ├── generic.cpython-38.pyc
-│   │       └── __init__.cpython-38.pyc
+│   │   └── __init__.py
 │   ├── static
 │   │   ├── css
 │   │   │   ├── annotorious_2.2.4_temp
@@ -84,7 +66,7 @@
 │           ├── js.html
 │           ├── metadata.html
 │           └── recherche.html
+├── db_dev.sqlite
 ├── db_prod.sqlite
-├── db_test.sqlite
 └── run.py
 ```
